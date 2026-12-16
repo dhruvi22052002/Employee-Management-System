@@ -1,0 +1,14 @@
+
+Employee Management System
+
+Project Name: Employee Management System
+
+Purpose:
+This project is created to manage employee information.
+
+Employee Details:
+- Employee Name
+- Email
+- Phone Number
+- Department
+- Designation
