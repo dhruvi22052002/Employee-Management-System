@@ -12,3 +12,6 @@ Employee Details:
 - Phone Number
 - Department
 - Designation
+
+Project Status: In Progress
+Created for GitHub Learning Practice
